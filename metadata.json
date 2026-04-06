@@ -1,0 +1,501 @@
+{
+  "format": "scripture burrito",
+  "meta": {
+    "version": "1.0.0",
+    "category": "source",
+    "defaultLocale": "en",
+    "dateCreated": "2026-04-02T22:21:51.225041+00:00",
+    "generator": {
+      "softwareName": "txt2USFM",
+      "softwareVersion": "1.4.5"
+    }
+  },
+  "idAuthorities": {
+    "wycliffeassociates": {
+      "id": "https://www.wycliffeassociates.org",
+      "name": {
+        "en": "Wycliffe Associates"
+      }
+    }
+  },
+  "identification": {
+    "primary": {
+      "wacs": {
+        "Tech_Advance:": {
+          "revision": "latest",
+          "timestamp": "2026-04-02T22:21:51.225041+00:00"
+        }
+      }
+    },
+    "name": {
+      "en": "Bible"
+    }
+  },
+  "confidential": false,
+  "type": {
+    "flavorType": {
+      "name": "scripture",
+      "flavor": {
+        "name": "textTranslation",
+        "projectType": "standard",
+        "translationType": "newTranslation",
+        "audience": "common",
+        "usfmVersion": "3.0"
+      },
+      "currentScope": {
+        "1CO": [],
+        "1JN": [],
+        "1PE": [],
+        "1TH": [],
+        "1TI": [],
+        "2CO": [],
+        "2JN": [],
+        "2PE": [],
+        "2TH": [],
+        "2TI": [],
+        "3JN": [],
+        "ACT": [],
+        "COL": [],
+        "EPH": [],
+        "GAL": [],
+        "HEB": [],
+        "JAS": [],
+        "JHN": [],
+        "JUD": [],
+        "LUK": [],
+        "MAT": [],
+        "MRK": [],
+        "PHM": [],
+        "PHP": [],
+        "REV": [],
+        "ROM": [],
+        "TIT": []
+      }
+    }
+  },
+  "copyright": {
+    "licenses": [
+      {
+        "ingredient": "LICENSE.md"
+      }
+    ]
+  },
+  "languages": [
+    {
+      "tag": "ida-x-tiriki",
+      "name": {
+        "en": "Tiriki"
+      },
+      "scriptDirection": "ltr"
+    }
+  ],
+  "ingredients": {
+    "47-1co.usfm": {
+      "checksum": {
+        "md5": "824f37fa75ba85f0d9de558d3db3f8cf"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 64900,
+      "scope": {
+        "1CO": []
+      }
+    },
+    "63-1jn.usfm": {
+      "checksum": {
+        "md5": "e434197d59860488b6718a7c35ed02cb"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 12149,
+      "scope": {
+        "1JN": []
+      }
+    },
+    "61-1pe.usfm": {
+      "checksum": {
+        "md5": "cdf8f5d6a89c182dff485174cdaf8740"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 15803,
+      "scope": {
+        "1PE": []
+      }
+    },
+    "53-1th.usfm": {
+      "checksum": {
+        "md5": "10043730396c0d30482fe42e0aed64f8"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 12675,
+      "scope": {
+        "1TH": []
+      }
+    },
+    "55-1ti.usfm": {
+      "checksum": {
+        "md5": "b498c7b83d57ae6bf49ae320ad46b807"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 19957,
+      "scope": {
+        "1TI": []
+      }
+    },
+    "48-2co.usfm": {
+      "checksum": {
+        "md5": "bc37ed1809202eccc8afba3f33e88851"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 50396,
+      "scope": {
+        "2CO": []
+      }
+    },
+    "64-2jn.usfm": {
+      "checksum": {
+        "md5": "d5e25336bf8576c8c45357ffbc65b35c"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 1557,
+      "scope": {
+        "2JN": []
+      }
+    },
+    "62-2pe.usfm": {
+      "checksum": {
+        "md5": "dccf03f036bcc341bdd89bb3845af2b4"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 11262,
+      "scope": {
+        "2PE": []
+      }
+    },
+    "54-2th.usfm": {
+      "checksum": {
+        "md5": "73ef69e508c2880171eccf0aa0ffc441"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 7202,
+      "scope": {
+        "2TH": []
+      }
+    },
+    "56-2ti.usfm": {
+      "checksum": {
+        "md5": "7305b657b8596be06dea0ea6fc213dda"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 14686,
+      "scope": {
+        "2TI": []
+      }
+    },
+    "65-3jn.usfm": {
+      "checksum": {
+        "md5": "d444c883909f161653bd39df31546361"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 2368,
+      "scope": {
+        "3JN": []
+      }
+    },
+    "45-act.usfm": {
+      "checksum": {
+        "md5": "c90a2324db371b4f174c193df82e98ed"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 146727,
+      "scope": {
+        "ACT": []
+      }
+    },
+    "52-col.usfm": {
+      "checksum": {
+        "md5": "60ac42228b29c771d040883832231baf"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 17108,
+      "scope": {
+        "COL": []
+      }
+    },
+    "50-eph.usfm": {
+      "checksum": {
+        "md5": "c9f62c9ef69f1023b6e6ec53f2cca500"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 25057,
+      "scope": {
+        "EPH": []
+      }
+    },
+    "49-gal.usfm": {
+      "checksum": {
+        "md5": "177c141eb71bc10e6905417a8cb6728a"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 27018,
+      "scope": {
+        "GAL": []
+      }
+    },
+    "59-heb.usfm": {
+      "checksum": {
+        "md5": "2c0a47efa5388d74af6909b8c75e514b"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 58362,
+      "scope": {
+        "HEB": []
+      }
+    },
+    "60-jas.usfm": {
+      "checksum": {
+        "md5": "a562be5d068cc79271384d4bdcd211b3"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 14953,
+      "scope": {
+        "JAS": []
+      }
+    },
+    "44-jhn.usfm": {
+      "checksum": {
+        "md5": "9af22b4959a313331f5c91a4e2774126"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 128782,
+      "scope": {
+        "JHN": []
+      }
+    },
+    "66-jud.usfm": {
+      "checksum": {
+        "md5": "228b29e4052bb6ed92575154f16c9270"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 4396,
+      "scope": {
+        "JUD": []
+      }
+    },
+    "43-luk.usfm": {
+      "checksum": {
+        "md5": "76075a194584b37997ba21a469409e58"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 177719,
+      "scope": {
+        "LUK": []
+      }
+    },
+    "41-mat.usfm": {
+      "checksum": {
+        "md5": "037547728a3fc0ffdb47fb5a62897ae2"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 136666,
+      "scope": {
+        "MAT": []
+      }
+    },
+    "42-mrk.usfm": {
+      "checksum": {
+        "md5": "01401bfcc96cc44f8a18d42f9b2001e9"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 84933,
+      "scope": {
+        "MRK": []
+      }
+    },
+    "58-phm.usfm": {
+      "checksum": {
+        "md5": "29693233dc7df89df85af346efd3b94e"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 2211,
+      "scope": {
+        "PHM": []
+      }
+    },
+    "51-php.usfm": {
+      "checksum": {
+        "md5": "9e88c5e96d4f367509c6caf6cc2086d7"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 18640,
+      "scope": {
+        "PHP": []
+      }
+    },
+    "67-rev.usfm": {
+      "checksum": {
+        "md5": "8eecc00e99b8fb9484b42973ff919fb1"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 78977,
+      "scope": {
+        "REV": []
+      }
+    },
+    "46-rom.usfm": {
+      "checksum": {
+        "md5": "261dfa7675c88727e2d55604794c4807"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 66862,
+      "scope": {
+        "ROM": []
+      }
+    },
+    "57-tit.usfm": {
+      "checksum": {
+        "md5": "b2870626a2e6e0588d555af05095404c"
+      },
+      "mimeType": "text/x-usfm",
+      "size": 6857,
+      "scope": {
+        "TIT": []
+      }
+    }
+  },
+  "localizedNames": {
+    "1CO": {
+      "short": {
+        "ida-x-tiriki": "Ipalwa Yu Khurhaanga Ya Paulu Ya Handiichira Vakoliinso"
+      }
+    },
+    "1JN": {
+      "short": {
+        "ida-x-tiriki": "Yohana 1"
+      }
+    },
+    "1PE": {
+      "short": {
+        "ida-x-tiriki": "1Petero"
+      }
+    },
+    "1TH": {
+      "short": {
+        "ida-x-tiriki": "Vatesalonike"
+      }
+    },
+    "1TI": {
+      "short": {
+        "ida-x-tiriki": "Ipalwa Yu Khurhaanga Khu Timoteo"
+      }
+    },
+    "2CO": {
+      "short": {
+        "ida-x-tiriki": "Ipalwa Ya Khaviri Ya Paulu Yahandiichira"
+      }
+    },
+    "2JN": {
+      "short": {
+        "ida-x-tiriki": "2 Yohana"
+      }
+    },
+    "2PE": {
+      "short": {
+        "ida-x-tiriki": "Ipalwa Ya Khaviri Ya Petero"
+      }
+    },
+    "2TH": {
+      "short": {
+        "ida-x-tiriki": "2 Vatesalonike"
+      }
+    },
+    "2TI": {
+      "short": {
+        "ida-x-tiriki": "Ipalwa Ya Khaviri Ya Paulu Yahaandiikira"
+      }
+    },
+    "3JN": {
+      "short": {
+        "ida-x-tiriki": "Ipalwa Ya Khavaka Ya Yuhaana"
+      }
+    },
+    "ACT": {
+      "short": {
+        "ida-x-tiriki": "Vikholwa Vya Varumwa"
+      }
+    },
+    "COL": {
+      "short": {
+        "ida-x-tiriki": "Ipalwa Ya Paulu Yahaandichira Vakolosai"
+      }
+    },
+    "EPH": {
+      "short": {
+        "ida-x-tiriki": "Ipalwa Ya Paulu Yahaandiichira Vaefeso"
+      }
+    },
+    "GAL": {
+      "short": {
+        "ida-x-tiriki": "Vagalatia"
+      }
+    },
+    "HEB": {
+      "short": {
+        "ida-x-tiriki": "Vahebrania"
+      }
+    },
+    "JAS": {
+      "short": {
+        "ida-x-tiriki": "James"
+      }
+    },
+    "JHN": {
+      "short": {
+        "ida-x-tiriki": "Yuhaana"
+      }
+    },
+    "JUD": {
+      "short": {
+        "ida-x-tiriki": "Ipalwa Ya Yuuta"
+      }
+    },
+    "LUK": {
+      "short": {
+        "ida-x-tiriki": "Luka"
+      }
+    },
+    "MAT": {
+      "short": {
+        "ida-x-tiriki": "Matayo"
+      }
+    },
+    "MRK": {
+      "short": {
+        "ida-x-tiriki": "Maliko"
+      }
+    },
+    "PHM": {
+      "short": {
+        "ida-x-tiriki": "Filimona"
+      }
+    },
+    "PHP": {
+      "short": {
+        "ida-x-tiriki": "Vafilipi"
+      }
+    },
+    "REV": {
+      "short": {
+        "ida-x-tiriki": "Likhuunula"
+      }
+    },
+    "ROM": {
+      "short": {
+        "ida-x-tiriki": "Varumi"
+      }
+    },
+    "TIT": {
+      "short": {
+        "ida-x-tiriki": "Tito"
+      }
+    }
+  }
+}

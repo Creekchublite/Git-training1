@@ -1,0 +1,231 @@
+dublin_core:
+  conformsto: rc0.2
+  contributor:
+  - Eembracekenya
+  - Embracekenya
+  - Past  Amayi
+  - Past.  John  Amayi
+  - Pastor   John   Amayi
+  - Pastor  Amayi
+  - Pastor  John  Amayi
+  - Pastor  John  Siva  Amayi
+  - Pastor Amayi
+  - Pastor John Siva Amayi
+  creator: Bible translation community
+  description: An unrestricted literal Bible
+  format: text/usfm
+  identifier: reg
+  issued: '2026-04-02'
+  language:
+    direction: ltr
+    identifier: ida-x-tiriki
+    title: Tiriki
+  modified: '2026-04-02'
+  publisher: Wycliffe Associates
+  relation:
+  - ida-x-tiriki/reg
+  rights: CC BY-SA 4.0
+  source:
+  - identifier: ulb
+    language: en
+    version: 21-05
+  - identifier: ulb
+    language: en
+    version: 24-02
+  subject: Bible
+  title: Bible
+  type: bundle
+  version: 21-05.1
+checking:
+  checking_entity: []
+  checking_level: '1'
+projects:
+- title: Matayo
+  identifier: mat
+  path: ./41-MAT.usfm
+  sort: 40
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Maliko
+  identifier: mrk
+  path: ./42-MRK.usfm
+  sort: 41
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Luka
+  identifier: luk
+  path: ./43-LUK.usfm
+  sort: 42
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Yuhaana
+  identifier: jhn
+  path: ./44-JHN.usfm
+  sort: 43
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Vikholwa Vya Varumwa
+  identifier: act
+  path: ./45-ACT.usfm
+  sort: 44
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Varumi
+  identifier: rom
+  path: ./46-ROM.usfm
+  sort: 45
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Ipalwa Yu Khurhaanga Ya Paulu Ya Handiichira Vakoliinso
+  identifier: 1co
+  path: ./47-1CO.usfm
+  sort: 46
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Ipalwa Ya Khaviri Ya Paulu Yahandiichira
+  identifier: 2co
+  path: ./48-2CO.usfm
+  sort: 47
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Vagalatia
+  identifier: gal
+  path: ./49-GAL.usfm
+  sort: 48
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Ipalwa Ya Paulu Yahaandiichira Vaefeso
+  identifier: eph
+  path: ./50-EPH.usfm
+  sort: 49
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Vafilipi
+  identifier: php
+  path: ./51-PHP.usfm
+  sort: 50
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Ipalwa Ya Paulu Yahaandichira Vakolosai
+  identifier: col
+  path: ./52-COL.usfm
+  sort: 51
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Vatesalonike
+  identifier: 1th
+  path: ./53-1TH.usfm
+  sort: 52
+  categories:
+  - bible-nt
+  versification: ufw
+- title: 2 Vatesalonike
+  identifier: 2th
+  path: ./54-2TH.usfm
+  sort: 53
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Ipalwa Yu Khurhaanga Khu Timoteo
+  identifier: 1ti
+  path: ./55-1TI.usfm
+  sort: 54
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Ipalwa Ya Khaviri Ya Paulu Yahaandiikira
+  identifier: 2ti
+  path: ./56-2TI.usfm
+  sort: 55
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Tito
+  identifier: tit
+  path: ./57-TIT.usfm
+  sort: 56
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Filimona
+  identifier: phm
+  path: ./58-PHM.usfm
+  sort: 57
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Vahebrania
+  identifier: heb
+  path: ./59-HEB.usfm
+  sort: 58
+  categories:
+  - bible-nt
+  versification: ufw
+- title: James
+  identifier: jas
+  path: ./60-JAS.usfm
+  sort: 59
+  categories:
+  - bible-nt
+  versification: ufw
+- title: 1Petero
+  identifier: 1pe
+  path: ./61-1PE.usfm
+  sort: 60
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Ipalwa Ya Khaviri Ya Petero
+  identifier: 2pe
+  path: ./62-2PE.usfm
+  sort: 61
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Yohana 1
+  identifier: 1jn
+  path: ./63-1JN.usfm
+  sort: 62
+  categories:
+  - bible-nt
+  versification: ufw
+- title: 2 Yohana
+  identifier: 2jn
+  path: ./64-2JN.usfm
+  sort: 63
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Ipalwa Ya Khavaka Ya Yuhaana
+  identifier: 3jn
+  path: ./65-3JN.usfm
+  sort: 64
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Ipalwa Ya Yuuta
+  identifier: jud
+  path: ./66-JUD.usfm
+  sort: 65
+  categories:
+  - bible-nt
+  versification: ufw
+- title: Likhuunula
+  identifier: rev
+  path: ./67-REV.usfm
+  sort: 66
+  categories:
+  - bible-nt
+  versification: ufw

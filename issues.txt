@@ -1,0 +1,51 @@
+Issues detected by verifyUSFM version 1.4.5, 2026-04-05, C:/wacs/Tiriki/ida-x-tiriki_reg
+   with reference to en_ulb 21-05 as the source text.
+-------------------
+Optional text or untagged footnote at MAT 24:15
+Translation is very short compared to en_ulb 21-05 source: MAT 27:48
+Optional text or untagged footnote at MRK 3:14
+Optional text or untagged footnote at MRK 5:42
+Mismatched square brackets at MRK 7:3
+Optional text or untagged footnote at MRK 7:3
+Mismatched square brackets at MRK 7:4
+Optional text or untagged footnote at MRK 7:11
+Optional text or untagged footnote at MRK 9:6
+Bracket or parens in MRK 9:44 may indicate optional or alternative text
+Bracket or parens in MRK 9:46 may indicate optional or alternative text
+Optional text or untagged footnote at MRK 13:14
+Optional text or untagged footnote at MRK 14:40
+Mismatched parentheses at LUK 7:29
+Mismatched parentheses at LUK 7:30
+Optional text or untagged footnote at LUK 21:36
+Optional text or untagged footnote at LUK 22:14
+Mismatched square brackets at LUK 22:20
+Optional text or untagged footnote at LUK 22:30
+Bracket or parens in JHN 5:3 (footnotes are common there)
+Optional text or untagged footnote at ACT 9:36
+Optional text or untagged footnote at ACT 11:12
+Optional text or untagged footnote at ACT 13:1
+Optional text or untagged footnote at ACT 13:8
+Optional text or untagged footnote at ACT 28:14
+Optional text or untagged footnote at 2TH 1:10
+Paragraph marker after verse marker, or empty verse: PHM 1:7
+Empty verse: PHM 1:7
+Translation is very short compared to en_ulb 21-05 source: PHM 1:16
+Mismatched parentheses at HEB 7:11
+Book title matches English: James
+26684 unique words. 17821 (66%) of them occur only once.
+
+SUMMARY:
+Optional text or untagged footnote at ...:  17 occurrences.
+Mismatched square brackets at ...:  3 occurrences.
+Mismatched parentheses at ...:  3 occurrences.
+Translation is very short compared to en_ulb 21-05 source: ...:  2 occurrences.
+Bracket or parens in MRK 9:4...:  2 occurrences.
+Bracket or parens in JHN 5:3 (footnotes are common there)
+Paragraph marker after verse marker, or empty verse: PHM 1:7
+Empty verse: PHM 1:7
+Book title matches English: James
+26684 unique words. 17821 (66%) of them occur only once.
+
+32 issues reported.
+But these kinds of warnings were suppressed:
+    Straight quotes.
