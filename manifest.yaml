@@ -20,7 +20,7 @@ dublin_core:
     direction: ltr
     identifier: ida-x-tiriki
     title: Tiriki
-  modified: '2026-04-02'
+  modified: '2026-05-07'
   publisher: Wycliffe Associates
   relation:
   - ida-x-tiriki/reg
@@ -61,35 +61,35 @@ projects:
   categories:
   - bible-nt
   versification: ufw
-- title: Yuhaana
+- title: Yuhana
   identifier: jhn
   path: ./44-JHN.usfm
   sort: 43
   categories:
   - bible-nt
   versification: ufw
-- title: Vikholwa Vya Varumwa
+- title: Vikholwa Vya Varhumwa
   identifier: act
   path: ./45-ACT.usfm
   sort: 44
   categories:
   - bible-nt
   versification: ufw
-- title: Varumi
+- title: Ipalwa Ya Paulu Ya Handichira Varoma
   identifier: rom
   path: ./46-ROM.usfm
   sort: 45
   categories:
   - bible-nt
   versification: ufw
-- title: Ipalwa Yu Khurhaanga Ya Paulu Ya Handiichira Vakoliinso
+- title: Ipalwa Yu Khurhanga Ya Paulu Ya Handichira Vakolinso
   identifier: 1co
   path: ./47-1CO.usfm
   sort: 46
   categories:
   - bible-nt
   versification: ufw
-- title: Ipalwa Ya Khaviri Ya Paulu Yahandiichira
+- title: Vaheburaniahaviri Ya Paulu Yahandichira
   identifier: 2co
   path: ./48-2CO.usfm
   sort: 47
@@ -103,7 +103,7 @@ projects:
   categories:
   - bible-nt
   versification: ufw
-- title: Ipalwa Ya Paulu Yahaandiichira Vaefeso
+- title: Ipalwa Ya Paulu Yahandichira Vahefeso
   identifier: eph
   path: ./50-EPH.usfm
   sort: 49
@@ -117,35 +117,35 @@ projects:
   categories:
   - bible-nt
   versification: ufw
-- title: Ipalwa Ya Paulu Yahaandichira Vakolosai
+- title: Ipalwa Ya Paulu Yahandichira Vakolosai
   identifier: col
   path: ./52-COL.usfm
   sort: 51
   categories:
   - bible-nt
   versification: ufw
-- title: Vatesalonike
+- title: Ipalwa Yu Khurhanga Ya Paulu Ya Handichira Vatesalonike
   identifier: 1th
   path: ./53-1TH.usfm
   sort: 52
   categories:
   - bible-nt
   versification: ufw
-- title: 2 Vatesalonike
+- title: Ipalwa Ya Khaviri Ya Paulu Ya Handichira Vatesalonike
   identifier: 2th
   path: ./54-2TH.usfm
   sort: 53
   categories:
   - bible-nt
   versification: ufw
-- title: Ipalwa Yu Khurhaanga Khu Timoteo
+- title: Ipalwa Yu Khurhanga Khu Timoteo
   identifier: 1ti
   path: ./55-1TI.usfm
   sort: 54
   categories:
   - bible-nt
   versification: ufw
-- title: Ipalwa Ya Khaviri Ya Paulu Yahaandiikira
+- title: Ipalwa Ya Khaviri Ya Paulu Yahandikira Timoteo
   identifier: 2ti
   path: ./56-2TI.usfm
   sort: 55
@@ -166,63 +166,63 @@ projects:
   categories:
   - bible-nt
   versification: ufw
-- title: Vahebrania
+- title: Vaheburania
   identifier: heb
   path: ./59-HEB.usfm
   sort: 58
   categories:
   - bible-nt
   versification: ufw
-- title: James
+- title: Yakobo
   identifier: jas
   path: ./60-JAS.usfm
   sort: 59
   categories:
   - bible-nt
   versification: ufw
-- title: 1Petero
+- title: 1 Petero
   identifier: 1pe
   path: ./61-1PE.usfm
   sort: 60
   categories:
   - bible-nt
   versification: ufw
-- title: Ipalwa Ya Khaviri Ya Petero
+- title: Ipalwa Yakhaviri Ya Petero
   identifier: 2pe
   path: ./62-2PE.usfm
   sort: 61
   categories:
   - bible-nt
   versification: ufw
-- title: Yohana 1
+- title: Ipalwa Yu Khurhanga Ya Yuhana
   identifier: 1jn
   path: ./63-1JN.usfm
   sort: 62
   categories:
   - bible-nt
   versification: ufw
-- title: 2 Yohana
+- title: 2 Yuhana
   identifier: 2jn
   path: ./64-2JN.usfm
   sort: 63
   categories:
   - bible-nt
   versification: ufw
-- title: Ipalwa Ya Khavaka Ya Yuhaana
+- title: Ipalwa Ya Khavaka Ya Yuhana
   identifier: 3jn
   path: ./65-3JN.usfm
   sort: 64
   categories:
   - bible-nt
   versification: ufw
-- title: Ipalwa Ya Yuuta
+- title: Ipalwa Ya Yuda
   identifier: jud
   path: ./66-JUD.usfm
   sort: 65
   categories:
   - bible-nt
   versification: ufw
-- title: Likhuunula
+- title: Likhunula
   identifier: rev
   path: ./67-REV.usfm
   sort: 66
